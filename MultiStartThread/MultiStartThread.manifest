@@ -1,0 +1,13 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "addin",
+  "id": "8e6f4c1a-3b2d-4f7e-9a51-6c0d2b7e4f13",
+  "author": "yt",
+  "description": {
+    "": "Multi-start thread custom feature for a selected cylindrical face, with thread form presets and PET-bottle style run-out. Designed for FDM 3D printing."
+  },
+  "version": "0.3.0",
+  "runOnStartup": true,
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}
